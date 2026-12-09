@@ -1,5 +1,5 @@
 ---
-title: Prise en charge [!DNL Customer Attributes] du règlement général sur la protection des données
+title: '[!DNL Customer Attributes] Prise en charge du Règlement général sur la protection des données'
 description: Découvrez la prise en charge des attributs du client pour le Règlement général sur la protection des données
 feature: Customer Attributes
 topic: Administration
@@ -7,9 +7,6 @@ role: Admin
 level: Experienced
 exl-id: 02417c0c-6780-4699-9470-f1685c3cd25d
 TQID: 'https://experienceleague.adobe.com/wU6Y5XK5Fs9-w7Jl7THXjturzTVrsB7eh7GdExsS2TQ'
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -21,7 +18,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 7afb612bf6f14b87a57b7236c226e3f6e9b15380
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '409'
 ht-degree: 81%
@@ -32,11 +29,11 @@ Cette page décrit comment les [!DNL Customer Attributes] prennent en charge le 
 
 >[!IMPORTANT]
 >
->Le contenu de ce document ne constitue pas un avis juridique et ne vise pas à remplacer un avis juridique. Consultez votre service juridique pour obtenir des conseils concernant le RGPD.
+>Le contenu de ce document ne constitue pas un avis juridique et ne vise pas à remplacer un avis juridique. Consultez votre conseiller ou conseillère juridique pour obtenir des conseils concernant le RGPD.
 
 Le [Règlement général sur la protection des données](https://business.adobe.com/fr/privacy/general-data-protection-regulation.html), qui est entré en vigueur le 25 mai 2018, donne à tou (titulaires de données) à l’intérieur des frontières de l’Union européenne (UE) le contrôle de leurs données à caractère personnel. Il simplifie également l’environnement réglementaire pour le commerce international. Cette loi s’applique à toutes les entreprises (contrôleur de données) qui proposent des biens ou des services, surveillent le comportement ou collectent les données à caractère personnel d’individus se trouvant sur le territoire de l’UE au moment du traitement, quel que soit la localisation de ladite entreprise.
 
-Adobe CX Enterprise agit en tant que responsable du traitement des données pour toutes les données personnelles qu’elle reçoit et stocke pour le compte de ses clients. En tant que contrôleur de données, vous déterminez les données personnelles qu’Adobe CX Enterprise traite et stocke pour vous.
+Adobe CX Enterprise agit en tant que responsable du traitement des données pour toutes les données personnelles qu’il reçoit et stocke pour le compte de ses clients. En tant que contrôleur de données, vous déterminez les données personnelles que Adobe CX Enterprise traite et stocke pour vous.
 
 Ce document décrit comment les [!DNL Customer Attributes] prennent en charge les droits d’accès et de suppression des données des personnes titulaires de données selon le RGPD à l’aide de l’API Adobe Experience Platform Privacy Service et de l’interface utilisateur Privacy Service.
 
@@ -54,7 +51,7 @@ Pour envoyer des demandes d’accès et de suppression de données pour les [!DN
 
    Votre [ID d’organisation](../../administration/organizations.md) consiste en une chaîne alphanumérique de 24 caractères suivie de @AdobeOrg. Vous avez besoin de l’ID d’organisation pour envoyer des requêtes à l’API Privacy. Contactez l’assistance clientèle d’Adobe à l’adresse `gdprsupport@adobe.com` si vous ne parvenez pas à localiser l’ID.
 
-1. Dans , vous pouvez envoyer des demandes d&#39;accès et de suppression à [!DNL Customer Attributes] et vérifier le statut des demandes existantes.
+1. Dans [!UICONTROL Privacy Service], vous pouvez envoyer des demandes d’accès et de suppression à [!DNL Customer Attributes] et vérifier le statut des demandes existantes.
 
 ## Valeurs de champ requises dans les demandes JSON relatives aux [!DNL Customer Attributes]
 
