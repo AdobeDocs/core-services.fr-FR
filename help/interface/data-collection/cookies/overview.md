@@ -4,9 +4,6 @@ title: Utilisation des cookies dans CX Enterprise
 uuid: 4255a13a-917b-4b5f-a7d4-4b2e7521d189
 exl-id: 60f1a89e-d989-461b-a6a3-c1df022cd30b
 TQID: https://experienceleague.adobe.com/GH5WHcI9440NKYpUzizHlhOMlBSf-Y0WQ5GDBaSvqNI
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -23,7 +20,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: b39f5e2ebae20b92fd984ca65462eb016837b4e2
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '644'
 ht-degree: 8%
@@ -42,12 +39,12 @@ Certains navigateurs bloquent les cookies tiers. Adobe dispose de moyens pour s�
 
 * [Service d’identification des visiteurs](https://experienceleague.adobe.com/fr/docs/id-service/using/intro/overview) : le service d’identification des visiteurs définit toujours les cookies propriétaires, que le domaine de votre collection corresponde au domaine de votre site. Il utilise JavaScript pour placer le cookie sur le domaine de votre site.
 
-* [Identifiants Analytics hérités](analytics.md) (par exemple, le cookie `s_vi`) : selon votre configuration, les cookies peuvent être propriétaires ou tiers :
+* [Identifiants Analytics hérités](analytics.md) (par exemple, le cookie `s_vi`) : selon votre configuration, les cookies sont propriétaires ou tiers :
 
   * Si votre serveur de collecte de données correspond au domaine de votre site, les cookies sont propriétaires.
   * S’il ne correspond pas, les cookies sont tiers. Si les cookies tiers sont bloqués, Adobe définit un cookie de secours (`s_fid`) au lieu du cookie habituel.
 
-Pour vous assurer que votre serveur de collection correspond au domaine de votre site, vous pouvez utiliser une **configuration CNAME**. Cette configuration implique la mise à jour de vos paramètres DNS pour pointer un domaine personnalisé (que vous possédez) vers des serveurs Adobe. Cette configuration fait apparaître le cookie de suivi comme propriétaire. Bien qu’un CNAME puisse fonctionner sur plusieurs domaines, tout domaine qui ne correspond pas au CNAME définit toujours des cookies tiers. Vous pouvez également [acheminer la collecte de données via un réseau CDN](../cdn.md) qui utilise votre propre domaine. Pour toutes les options, voir [Choisir un domaine de collecte de données](../collection-domain.md).
+Pour vous assurer que votre serveur de collection correspond au domaine de votre site, vous pouvez utiliser une **configuration CNAME**. Cette configuration implique la mise à jour de vos paramètres DNS pour pointer un domaine personnalisé (que vous possédez) vers des serveurs Adobe. Cette configuration fait apparaître le cookie de suivi comme propriétaire. Bien qu’un CNAME puisse fonctionner sur plusieurs domaines, tout domaine qui ne correspond pas au CNAME définit toujours des cookies tiers. Vous pouvez également [acheminer la collecte de données via un réseau CDN](../cdn.md) qui utilise votre propre domaine. Voir [Choisir un domaine de collecte de données](../collection-domain.md) pour toutes les options.
 
 >[!NOTE]
 >

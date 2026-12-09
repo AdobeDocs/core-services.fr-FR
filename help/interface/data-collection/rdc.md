@@ -3,9 +3,6 @@ title: Collecte de données régionales
 description: Découvrez la collecte de données régionale dans CX Enterprise.
 exl-id: 295e9736-2a58-48a8-9968-5dfa33b70d95
 TQID: https://experienceleague.adobe.com/hjHQDRoNOP2e6pKhKHB9DZaII2o8eJVzL5wjRzaMFwM
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -20,7 +17,7 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a714343bc3e17145e51fd99f64690e7d69ab4d9d
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '399'
 ht-degree: 1%
@@ -36,7 +33,7 @@ Le workflow de collecte de données régionale offre plusieurs avantages :
 
 ## Collecte de données propriétaire
 
-La collecte de données propriétaire utilise une implémentation CNAME pour acheminer les données vers Adobe via votre propre domaine. Votre type de collecte de données régionale est sélectionné dans le cadre du processus de configuration du [Programme de certificat géré par &#x200B;](adobe-managed-cert.md). Pour vérifier ou mettre à jour votre type de collecte de données régionale, contactez l’équipe de votre compte Adobe. Les types de collecte de données régionale suivants et les centres de données associés sont disponibles :
+La collecte de données propriétaire utilise une implémentation CNAME pour acheminer les données vers Adobe via votre propre domaine. Votre type de collecte de données régionale est sélectionné dans le cadre du processus de configuration du [Programme de certificat géré par Adobe](adobe-managed-cert.md). Pour vérifier ou mettre à jour votre type de collecte de données régionale, contactez l’équipe de votre compte Adobe. Les types de collecte de données régionale suivants et les centres de données associés sont disponibles :
 
 | Type de collecte de données régionale | Centres de collecte de données |
 | --- | --- |
@@ -47,7 +44,7 @@ La collecte de données propriétaire utilise une implémentation CNAME pour ach
 | Asie-Pacifique uniquement | Mumbai, Singapour, Tokyo, Sydney |
 | Chine uniquement* | Pékin |
 
-Le collecte de données régionale _*Chine nécessite le package complémentaire Optimisation des performances pour la Chine et s’applique uniquement à Adobe Analytics qui utilise la collecte de données AppMeasurement. Les autres services CX Enterprise et la collecte de données Web SDK ne sont pas pris en charge. Contactez l’équipe chargée de votre compte Adobe pour en savoir plus sur le package de modules complémentaires d’optimisation des performances pour la Chine._
+_*China RDC nécessite le package complémentaire Optimisation des performances pour la Chine et s’applique uniquement à Adobe Analytics utilisant la collecte de données AppMeasurement. Les autres services CX Enterprise et la collecte de données Web SDK ne sont pas pris en charge. Contactez l’équipe chargée de votre compte Adobe pour en savoir plus sur le package complémentaire Optimisation des performances pour la Chine._
 
 Si vous [acheminez la collecte de données via un réseau CDN](cdn.md), les types de collecte de données régionale verrouillés nécessitent une origine propriétaire avec un [certificat géré par le client](customer-managed-cert.md).
 
@@ -60,6 +57,6 @@ La collecte de données tierce utilise des domaines de cookies qui ne correspond
 | Par défaut | Oregon, Virginie, Irlande, Paris, Mumbai, Singapour, Tokyo, Sydney |
 | Par défaut + Chine* | Pékin*, Oregon, Virginie, Irlande, Paris, Mumbai, Singapour, Tokyo, Sydney |
 
-_*Nécessite le package de module complémentaire d’optimisation des performances pour la Chine. Consultez la section Collecte de données propriétaire ci-dessus pour plus d’informations._
+_*Nécessite le package de module complémentaire Optimisation des performances pour la Chine. Voir la section Collecte de données propriétaire ci-dessus pour plus d’informations._
 
 Les données acheminées via un réseau CDN vers une [origine tierce](cdn.md#third-party-origin) utilisent toujours le type de collecte de données régionale par défaut.
