@@ -5,21 +5,21 @@ breadcrumb-title: Interface et administration de CX Enterprise
 title: Guide d’interface et d’administration de CX Enterprise
 description: Découvrez l’interface et l’administration de CX Enterprise. Parcourez les rubriques sur l’IA, l’administration, les services partagés, la collecte de données, les cookies, les notes de mise à jour et les questions fréquentes.
 index: true
-source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
+source-git-commit: fd34ce3c983478c3efe2358b6fc90b30574936ce
 workflow-type: tm+mt
-source-wordcount: '218'
-ht-degree: 56%
+source-wordcount: '214'
+ht-degree: 59%
 ---
 # Interface et administration de CX Enterprise {#interface}
 
 + [Interface et administration de CX Enterprise](/help/interface/home.md)
 + Prise en main {#get-started}
-  + [Prise en main de CX Enterprise](/help/interface/get-started-using-cxe.md)
+  + [Commencer avec CX Enterprise](/help/interface/get-started-using-cxe.md)
 + Administration {#administration}
   + [Préférences et notifications du compte](/help/interface/features/account-preferences.md)
   + [Prise en charge des navigateurs et des langues](/help/interface/browser-language.md)
   + [Gestion des utilisateurs et des produits](/help/interface/administration/admin-console.md)
-  + [Outil d’administration](/help/interface/administration/admin-tool-experience-cloud.md)
+  + [Outil d’administration](/help/interface/administration/admin-tool.md)
   + [Liaison d’organisations et de comptes](/help/interface/administration/organizations.md)
   + [Intégrations](/help/interface/administration/integrations.md)
   + [Recherche unifiée](/help/interface/features/search.md)
