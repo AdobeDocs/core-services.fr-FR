@@ -66,7 +66,7 @@ La page [!UICONTROL Utilisateurs] indique les utilisateurs qui ont accès à CX 
 | --- | --- |
 | [!UICONTROL Nom] | Le prénom et le nom de l’utilisateur. Select du nom d’un utilisateur pour afficher des informations détaillées. |
 | [!UICONTROL E-mail] | Adresse e-mail associée au compte de l’utilisateur. |
-| [!UICONTROL Type d’ID] | Type d’identité du compte de l’utilisateur. Pour en savoir plus, voir [Types d&#39;identité dans Adobe Admin Console](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html). |
+| [!UICONTROL Type d’ID] | Type d’identité du compte de l’utilisateur. Pour en savoir plus, voir [Types d&#39;identité dans Adobe Admin Console](https://helpx.adobe.com/fr/business/enterprise/identity-sso/set-up-identity/identity-types.html). |
 | [!UICONTROL Solutions] | Applications CX Enterprise auxquelles l’utilisateur peut accéder. |
 | [!UICONTROL Dernière connexion] | Date et heure les plus récentes auxquelles l’utilisateur s’est connecté à CX Enterprise. |
 
@@ -100,7 +100,7 @@ La section **À propos** résume le compte utilisateur, notamment :
 * Nom
 * E-mail
 * Nom d’utilisateur. Les comptes Federated ID peuvent utiliser un nom d’utilisateur différent de l’adresse e-mail.
-* [Type d’identité](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)
+* [Type d’identité](https://helpx.adobe.com/fr/business/enterprise/identity-sso/set-up-identity/identity-types.html)
 * Pays
 * Dernière connexion
 
@@ -189,4 +189,4 @@ Les onglets et colonnes regroupent les articles en fonction des catégories de p
 
 ## Plus d’aide sur cette rubrique {#more-help}
 
-* [Gestion des utilisateurs dans Adobe Admin Console](https://helpx.adobe.com/business/enterprise/users/understand-user-management/user-management-overview.html)
+* [Gestion des utilisateurs dans Adobe Admin Console](https://helpx.adobe.com/fr/business/enterprise/users/understand-user-management/user-management-overview.html)
